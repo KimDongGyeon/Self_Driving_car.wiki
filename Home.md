@@ -15,7 +15,6 @@ Arduino
 * 아두이노 우노 보드
 * 휠 X4
 * 차체 틀
-![](file:///C:/Users/KH/Desktop/%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8.jpg)
 
 # 기능
 초음파 센서를 활용하여 전방 물체와의 거리를 측정하여 안전 거리 유지
@@ -28,11 +27,10 @@ Arduino
 ## 장기적 목표
 이용자의 별도의 입력 없이도 자율적으로 주행 및 주차, 차간 거리 유지가 가능한 자동차 제작 
 
-
 # 구현현황
 
-
-# GPL3.0
+# GPL3.0 Lisense Text
+* https://www.gnu.org/licenses/gpl-3.0.en.html
 
 # 참고 오픈소스 및 문서 링크
 * https://github.com/hsdgpg/self-driving-car
