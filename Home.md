@@ -36,3 +36,6 @@ Arduino
 
 ## 참고 오픈소스 및 문서 링크
 * https://github.com/hsdgpg/self-driving-car
+
+### Developer 대구대학교 컴퓨터공학과 권영빈, 김동견
+Copyright(c) 2017 By Yeongbin Kwon All rights Reserved.
